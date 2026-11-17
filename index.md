@@ -16,7 +16,7 @@ Absorbing Man | Abs Man | Mystic | 1/19/2023 | 01 | https://mcoc.gg/json/champio
 Adam Warlock |  | Cosmic | 5/25/2023 | 01 | https://mcoc.gg/json/champions/adamwarlock.json
 Aegon |  | Skill | 11/22/2018 | 01 | https://mcoc.gg/json/champions/aegon.json
 Agatha Harkness |  | Mystic | 8/13/2026 | 01 | https://mcoc.gg/json/champions/agatha.json
-Agent Venom |  | Skill | 4/4/2016 | 01 | https://mcoc.gg/json/champions/agentvenom.json
+Agent Venom |  | Skill | 4/14/2016 | 01 | https://mcoc.gg/json/champions/agentvenom.json
 Air-Walker |  | Cosmic | 8/13/2020 | 01 | https://mcoc.gg/json/champions/airwalker.json
 America Chavez |  | Mystic | 7/29/2021 | 01 | https://mcoc.gg/json/champions/americachavez.json
 Angela |  | Cosmic | 4/13/2017 | 01 | https://mcoc.gg/json/champions/angela.json
@@ -47,7 +47,7 @@ Black Panther (Civil War) | BPCW | Skill | 5/26/2016 | 01 | https://mcoc.gg/json
 Black Tarantula |  | Skill | 7/30/2026 | 01 | https://mcoc.gg/json/champions/blacktarantula.json
 Black Widow | BW | Skill | 5/7/2015 | 01 | https://mcoc.gg/json/champions/blackwidow.json
 Black Widow (Claire Voyant) | BWCV | Mystic | 9/5/2019 | 01 | https://mcoc.gg/json/champions/blackwidowclairevoyant.json
-Black Widow (Deadly Origin) | BWDO | Skill | 5/4/2020 | 01 | https://mcoc.gg/json/champions/bwdo.json
+Black Widow (Deadly Origin) | BWDO | Skill | 5/14/2020 | 01 | https://mcoc.gg/json/champions/bwdo.json
 Blade |  | Skill | 10/26/2017 | 01 | https://mcoc.gg/json/champions/blade.json
 Blade (Stellar-Forged) |  | Mystic | 4/29/2026 | 01 | https://mcoc.gg/json/champions/stellarblade.json
 Blue Marvel |  | Science | 2/26/2026 | 01 | https://mcoc.gg/json/champions/bluemarvel.json
@@ -76,7 +76,7 @@ Cull Obsidian |  | Cosmic | 5/16/2019 | 01 | https://mcoc.gg/json/champions/cull
 Cyclops (Blue Team) |  | Mutant | 1/21/2016 | 01 | https://mcoc.gg/json/champions/cyclopsblueteam.json
 Cyclops (New Xavier School) |  | Mutant | 12/10/2014 | 01 | https://mcoc.gg/json/champions/cyclops.json
 Dani Moonstar |  | Mutant | 6/15/2023 | 01 | https://mcoc.gg/json/champions/danimoonstar.json
-Daredevil (Classic) | Daredevil | Skill | 4/16/2016 | 01 | https://mcoc.gg/json/champions/daredevil.json
+Daredevil (Classic) | Daredevil | Skill | 4/16/2015 | 01 | https://mcoc.gg/json/champions/daredevil.json
 Daredevil (Hell's Kitchen) | DDHK | Skill | 11/19/2015 | 01 | https://mcoc.gg/json/champions/daredevilnetflix.json
 Dark Phoenix | DP | Cosmic | 5/7/2025 | 01 | https://mcoc.gg/json/champions/darkphoenix.json
 Darkhawk |  | Tech | 12/20/2018 | 01 | https://mcoc.gg/json/champions/darkhawk.json
@@ -124,7 +124,7 @@ Green Goblin |  | Tech | 8/3/2017 | 02 | https://mcoc.gg/json/champions/greengob
 Green Goblin (Stellar Forged) |  | Science | 9/16/2026 | 02 | https://mcoc.gg/json/champions/stellargreengoblin.json
 Groot |  | Cosmic | 12/24/2015 | 02 | https://mcoc.gg/json/champions/groot.json
 Guardian |  | Tech | 7/9/2020 | 02 | https://mcoc.gg/json/champions/guardian.json
-Guillotine |  | Mystic | 11/22/2015 | 02 | https://mcoc.gg/json/champions/guillotine.json
+Guillotine |  | Mystic | 10/22/2015 | 02 | https://mcoc.gg/json/champions/guillotine.json
 Guillotine (Deathless) |  | Mystic | 12/20/2023 | 02 | https://mcoc.gg/json/champions/deathlessguillotine.json
 Guillotine 2099 |  | Tech | 10/31/2019 | 02 | https://mcoc.gg/json/champions/guillotine2099.json
 Gwenom |  | Cosmic | 9/9/2026 | 02 | https://mcoc.gg/json/champions/gwenom.json
@@ -229,7 +229,7 @@ Nico Minoru |  | Mystic | 6/12/2025 | 03 | https://mcoc.gg/json/champions/nicomi
 Night Thrasher |  | Skill | 12/6/2018 | 03 | https://mcoc.gg/json/champions/nightthrasher.json
 Nightcrawler |  | Mutant | 7/7/2016 | 03 | https://mcoc.gg/json/champions/nightcrawler.json
 Nimrod |  | Tech | 9/23/2021 | 03 | https://mcoc.gg/json/champions/nimrod.json
-Northstar |  | Mutant | 7/27/2024 | 03 | https://mcoc.gg/json/champions/northstar.json
+Northstar |  | Mutant | 6/27/2024 | 03 | https://mcoc.gg/json/champions/northstar.json
 Nova |  | Cosmic | 1/23/2020 | 03 | https://mcoc.gg/json/champions/nova.json
 Odin |  | Cosmic | 3/25/2021 | 03 | https://mcoc.gg/json/champions/odin.json
 Okoye |  | Skill | 1/16/2025 | 03 | https://mcoc.gg/json/champions/okoye.json
@@ -239,7 +239,7 @@ Omega Sentinel |  | Tech | 3/31/2022 | 03 | https://mcoc.gg/json/champions/omega
 Onslaught |  | Mutant | 12/14/2023 | 03 | https://mcoc.gg/json/champions/onslaught.json
 Patriot |  | Skill | 7/18/2024 | 03 | https://mcoc.gg/json/champions/patriot.json
 Peni Parker |  | Tech | 8/26/2021 | 03 | https://mcoc.gg/json/champions/peniparker.json
-Phoenix |  | Cosmic | 11/13/2016 | 03 | https://mcoc.gg/json/champions/phoenix.json
+Phoenix |  | Cosmic | 10/13/2016 | 03 | https://mcoc.gg/json/champions/phoenix.json
 Photon |  | Science | 8/17/2023 | 03 | https://mcoc.gg/json/champions/photon.json
 Phyla-Vell |  | Cosmic | 6/11/2026 | 03 | https://mcoc.gg/json/champions/phylavell.json
 Pixie |  | Mutant | 3/12/2026 | 03 | https://mcoc.gg/json/champions/pixie.json
@@ -364,7 +364,7 @@ Viv Vision |  | Tech | 3/16/2023 | 04 | https://mcoc.gg/json/champions/vivvision
 Void |  | Science | 1/18/2018 | 04 | https://mcoc.gg/json/champions/void.json
 Vox |  | Cosmic | 8/31/2023 | 04 | https://mcoc.gg/json/champions/vox.json
 Vulture |  | Tech | 7/20/2017 | 04 | https://mcoc.gg/json/champions/vulture.json
-War Machine |  | Tech | 8/14/2015 | 04 | https://mcoc.gg/json/champions/warmachine.json
+War Machine |  | Tech | 8/13/2015 | 04 | https://mcoc.gg/json/champions/warmachine.json
 Warlock |  | Tech | 8/22/2019 | 04 | https://mcoc.gg/json/champions/warlock.json
 Wasp |  | Science | 7/5/2018 | 04 | https://mcoc.gg/json/champions/wasp.json
 Wave |  | Science | 5/28/2026 | 04 | https://mcoc.gg/json/champions/wave.json
