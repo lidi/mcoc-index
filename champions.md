@@ -4,9 +4,9 @@ Ability text: open the link in the last column of the champion's row.
 
 Detail files (effects, immunities, reacts-to, tags):
 - https://raw.githubusercontent.com/lidi/mcoc-index/main/details/01.md : Abomination - Elsa Bloodstone
-- https://raw.githubusercontent.com/lidi/mcoc-index/main/details/02.md : Emma Frost - Magneto
-- https://raw.githubusercontent.com/lidi/mcoc-index/main/details/03.md : Magneto (House of X) - Silver Centurion
-- https://raw.githubusercontent.com/lidi/mcoc-index/main/details/04.md : Silver Sable - Yondu
+- https://raw.githubusercontent.com/lidi/mcoc-index/main/details/02.md : Emma Frost - Magik
+- https://raw.githubusercontent.com/lidi/mcoc-index/main/details/03.md : Magneto - Silk
+- https://raw.githubusercontent.com/lidi/mcoc-index/main/details/04.md : Silver Centurion - Yondu
 
 Columns: name | alias | class | release date | details file | ability text link
 
@@ -197,7 +197,7 @@ M.O.D.O.K. | MODOK | Science | 12/21/2017 | 02 | https://mcoc.gg/json/champions/
 Madelyne Pryor |  | Mystic | 3/26/2026 | 02 | https://mcoc.gg/json/champions/madelynepryor.json
 Maestro |  | Cosmic | 11/15/2023 | 02 | https://mcoc.gg/json/champions/maestro.json
 Magik |  | Mystic | 1/22/2015 | 02 | https://mcoc.gg/json/champions/magik.json
-Magneto |  | Mutant | 6/18/2015 | 02 | https://mcoc.gg/json/champions/magneto.json
+Magneto |  | Mutant | 6/18/2015 | 03 | https://mcoc.gg/json/champions/magneto.json
 Magneto (House of X) | White Mags | Mutant | 8/27/2015 | 03 | https://mcoc.gg/json/champions/magnetomarvelnow.json
 Man-Thing |  | Mystic | 10/17/2019 | 03 | https://mcoc.gg/json/champions/manthing.json
 Mangog |  | Mystic | 3/11/2021 | 03 | https://mcoc.gg/json/champions/mangog.json
@@ -290,7 +290,7 @@ She-Hulk (Deathless) |  | Science | 12/20/2024 | 03 | https://mcoc.gg/json/champ
 Shocker |  | Tech | 4/13/2023 | 03 | https://mcoc.gg/json/champions/shocker.json
 Shuri |  | Tech | 11/17/2022 | 03 | https://mcoc.gg/json/champions/shuri.json
 Silk |  | Science | 7/20/2023 | 03 | https://mcoc.gg/json/champions/silk.json
-Silver Centurion |  | Tech | 4/29/2021 | 03 | https://mcoc.gg/json/champions/silvercenturion.json
+Silver Centurion |  | Tech | 4/29/2021 | 04 | https://mcoc.gg/json/champions/silvercenturion.json
 Silver Sable |  | Skill | 5/30/2024 | 04 | https://mcoc.gg/json/champions/silversable.json
 Silver Samurai |  | Mutant | 9/11/2025 | 04 | https://mcoc.gg/json/champions/silversamurai.json
 Silver Surfer |  | Cosmic | 12/12/2019 | 04 | https://mcoc.gg/json/champions/silversurfer.json
