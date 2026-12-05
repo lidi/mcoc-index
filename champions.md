@@ -297,7 +297,7 @@ Silver Surfer |  | Cosmic | 12/12/2019 | 04 | https://mcoc.gg/json/champions/sil
 Solvarch |  | Tech | 8/7/2025 | 04 | https://mcoc.gg/json/champions/solvarch.json
 Sorcerer Supreme |  | Mystic | 4/9/2020 | 04 | https://mcoc.gg/json/champions/sorcerersupreme.json
 Spider-Gwen |  | Science | 11/12/2015 | 04 | https://mcoc.gg/json/champions/spidergwen.json
-Spider-Ham | Ham | Science | 12/10/2020 | 04 | https://mcoc.gg/json/champions/spiderham.json
+Spider-Ham | Pig Ham | Science | 12/10/2020 | 04 | https://mcoc.gg/json/champions/spiderham.json
 Spider-Man (Classic) |  | Science | 12/10/2014 | 04 | https://mcoc.gg/json/champions/spiderman.json
 Spider-Man (Miles Morales) |  | Science | 1/7/2016 | 04 | https://mcoc.gg/json/champions/spidermanmilesmorales.json
 Spider-Man (Pavitr Prabhakar) |  | Mystic | 11/5/2025 | 04 | https://mcoc.gg/json/champions/pavitr.json
