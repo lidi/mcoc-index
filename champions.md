@@ -1,12 +1,13 @@
-# MCOC Champion Index (369 champions, source: mcoc.gg public data, refreshed daily)
+# MCOC Champion Index (370 champions, source: mcoc.gg public data, refreshed daily)
 
 Ability text: open the link in the last column of the champion's row.
 
 Detail files (effects, immunities, reacts-to, tags):
-- https://raw.githubusercontent.com/lidi/mcoc-index/main/details/01.md : Abomination - Elsa Bloodstone
-- https://raw.githubusercontent.com/lidi/mcoc-index/main/details/02.md : Emma Frost - Magik
-- https://raw.githubusercontent.com/lidi/mcoc-index/main/details/03.md : Magneto - Silk
-- https://raw.githubusercontent.com/lidi/mcoc-index/main/details/04.md : Silver Centurion - Yondu
+- https://raw.githubusercontent.com/lidi/mcoc-index/main/details/01.md : Abomination - Dust
+- https://raw.githubusercontent.com/lidi/mcoc-index/main/details/02.md : Ebony Maw - M'Baku
+- https://raw.githubusercontent.com/lidi/mcoc-index/main/details/03.md : M.O.D.O.K. - She-Hulk
+- https://raw.githubusercontent.com/lidi/mcoc-index/main/details/04.md : She-Hulk (Deathless) - Wong
+- https://raw.githubusercontent.com/lidi/mcoc-index/main/details/05.md : Yelena Belova - Yondu
 
 Columns: name | alias | class | release date | details file | ability text link
 
@@ -86,6 +87,7 @@ Deadpool (X-Force) | DPX | Mutant | 9/17/2015 | 01 | https://mcoc.gg/json/champi
 Diablo |  | Mystic | 1/24/2019 | 01 | https://mcoc.gg/json/champions/diablo.json
 Doctor Bong |  | Skill | 4/30/2026 | 01 | https://mcoc.gg/json/champions/doctorbong.json
 Doctor Doom |  | Mystic | 11/14/2019 | 01 | https://mcoc.gg/json/champions/doctordoom.json
+Doctor Doom (Doomsday) |  | Science | 12/21/2026 | 01 | https://mcoc.gg/json/champions/doomsday.json
 Doctor Octopus | Otto | Tech | 8/17/2017 | 01 | https://mcoc.gg/json/champions/doctoroctopus.json
 Doctor Strange | Dr Strange | Mystic | 3/19/2015 | 01 | https://mcoc.gg/json/champions/doctorstrange.json
 Doctor Voodoo |  | Mystic | 11/24/2016 | 01 | https://mcoc.gg/json/champions/doctorvoodoo.json
@@ -101,10 +103,10 @@ Dracula |  | Mystic | 10/16/2025 | 01 | https://mcoc.gg/json/champions/dracula.j
 Dragon Man |  | Mystic | 8/27/2020 | 01 | https://mcoc.gg/json/champions/dragonman.json
 Drax |  | Cosmic | 12/10/2014 | 01 | https://mcoc.gg/json/champions/drax.json
 Dust |  | Mutant | 2/29/2024 | 01 | https://mcoc.gg/json/champions/dust.json
-Ebony Maw |  | Mystic | 5/31/2019 | 01 | https://mcoc.gg/json/champions/ebonymaw.json
-Electro |  | Science | 2/6/2015 | 01 | https://mcoc.gg/json/champions/electro.json
-Elektra |  | Skill | 10/8/2015 | 01 | https://mcoc.gg/json/champions/elektra.json
-Elsa Bloodstone |  | Skill | 10/3/2019 | 01 | https://mcoc.gg/json/champions/elsabloodstone.json
+Ebony Maw |  | Mystic | 5/31/2019 | 02 | https://mcoc.gg/json/champions/ebonymaw.json
+Electro |  | Science | 2/6/2015 | 02 | https://mcoc.gg/json/champions/electro.json
+Elektra |  | Skill | 10/8/2015 | 02 | https://mcoc.gg/json/champions/elektra.json
+Elsa Bloodstone |  | Skill | 10/3/2019 | 02 | https://mcoc.gg/json/champions/elsabloodstone.json
 Emma Frost |  | Mutant | 9/27/2018 | 02 | https://mcoc.gg/json/champions/emmafrost.json
 Enchantress |  | Mystic | 8/29/2024 | 02 | https://mcoc.gg/json/champions/enchantress.json
 Falcon |  | Skill | 6/9/2016 | 02 | https://mcoc.gg/json/champions/falcon.json
@@ -193,10 +195,10 @@ Longshot |  | Mystic | 2/13/2020 | 02 | https://mcoc.gg/json/champions/longshot.
 Luke Cage | Papa Luke | Science | 11/26/2015 | 02 | https://mcoc.gg/json/champions/lukecage.json
 Lumatrix |  | Skill | 4/9/2025 | 02 | https://mcoc.gg/json/champions/lumatrix.json
 M'Baku | mbaku | Skill | 2/12/2026 | 02 | https://mcoc.gg/json/champions/mbaku.json
-M.O.D.O.K. | MODOK | Science | 12/21/2017 | 02 | https://mcoc.gg/json/champions/modok.json
-Madelyne Pryor |  | Mystic | 3/26/2026 | 02 | https://mcoc.gg/json/champions/madelynepryor.json
-Maestro |  | Cosmic | 11/15/2023 | 02 | https://mcoc.gg/json/champions/maestro.json
-Magik |  | Mystic | 1/22/2015 | 02 | https://mcoc.gg/json/champions/magik.json
+M.O.D.O.K. | MODOK | Science | 12/21/2017 | 03 | https://mcoc.gg/json/champions/modok.json
+Madelyne Pryor |  | Mystic | 3/26/2026 | 03 | https://mcoc.gg/json/champions/madelynepryor.json
+Maestro |  | Cosmic | 11/15/2023 | 03 | https://mcoc.gg/json/champions/maestro.json
+Magik |  | Mystic | 1/22/2015 | 03 | https://mcoc.gg/json/champions/magik.json
 Magneto |  | Mutant | 6/18/2015 | 03 | https://mcoc.gg/json/champions/magneto.json
 Magneto (House of X) | White Mags | Mutant | 8/27/2015 | 03 | https://mcoc.gg/json/champions/magnetomarvelnow.json
 Man-Thing |  | Mystic | 10/17/2019 | 03 | https://mcoc.gg/json/champions/manthing.json
@@ -286,10 +288,10 @@ Shang-Chi |  | Skill | 5/13/2021 | 03 | https://mcoc.gg/json/champions/shangchi.
 Shathra |  | Mystic | 9/26/2024 | 03 | https://mcoc.gg/json/champions/shathra.json
 Shatterstar |  | Mutant | 6/25/2026 | 03 | https://mcoc.gg/json/champions/shatterstar.json
 She-Hulk |  | Science | 3/3/2016 | 03 | https://mcoc.gg/json/champions/shehulk.json
-She-Hulk (Deathless) |  | Science | 12/20/2024 | 03 | https://mcoc.gg/json/champions/deathlessshehulk.json
-Shocker |  | Tech | 4/13/2023 | 03 | https://mcoc.gg/json/champions/shocker.json
-Shuri |  | Tech | 11/17/2022 | 03 | https://mcoc.gg/json/champions/shuri.json
-Silk |  | Science | 7/20/2023 | 03 | https://mcoc.gg/json/champions/silk.json
+She-Hulk (Deathless) |  | Science | 12/20/2024 | 04 | https://mcoc.gg/json/champions/deathlessshehulk.json
+Shocker |  | Tech | 4/13/2023 | 04 | https://mcoc.gg/json/champions/shocker.json
+Shuri |  | Tech | 11/17/2022 | 04 | https://mcoc.gg/json/champions/shuri.json
+Silk |  | Science | 7/20/2023 | 04 | https://mcoc.gg/json/champions/silk.json
 Silver Centurion |  | Tech | 4/29/2021 | 04 | https://mcoc.gg/json/champions/silvercenturion.json
 Silver Sable |  | Skill | 5/30/2024 | 04 | https://mcoc.gg/json/champions/silversable.json
 Silver Samurai |  | Mutant | 9/11/2025 | 04 | https://mcoc.gg/json/champions/silversamurai.json
@@ -376,6 +378,6 @@ Wolverine |  | Mutant | 12/10/2014 | 04 | https://mcoc.gg/json/champions/wolveri
 Wolverine (Weapon X) |  | Mutant | 3/11/2020 | 04 | https://mcoc.gg/json/champions/weaponx.json
 Wolverine (X-23) | Laura | Mutant | 3/17/2016 | 04 | https://mcoc.gg/json/champions/wolverinex23.json
 Wong | Wongers | Mystic | 5/26/2022 | 04 | https://mcoc.gg/json/champions/wong.json
-Yelena Belova |  | Skill | 5/15/2025 | 04 | https://mcoc.gg/json/champions/yelenabelova.json
-Yellowjacket |  | Science | 7/30/2015 | 04 | https://mcoc.gg/json/champions/yellowjacket.json
-Yondu |  | Tech | 5/25/2017 | 04 | https://mcoc.gg/json/champions/yondu.json
+Yelena Belova |  | Skill | 5/15/2025 | 05 | https://mcoc.gg/json/champions/yelenabelova.json
+Yellowjacket |  | Science | 7/30/2015 | 05 | https://mcoc.gg/json/champions/yellowjacket.json
+Yondu |  | Tech | 5/25/2017 | 05 | https://mcoc.gg/json/champions/yondu.json
