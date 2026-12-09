@@ -1,12 +1,12 @@
-# MCOC Champion Index (370 champions, source: mcoc.gg public data, refreshed daily)
+# MCOC Champion Index (371 champions, source: mcoc.gg public data, refreshed daily)
 
 Ability text: open the link in the last column of the champion's row.
 
 Detail files (effects, immunities, reacts-to, tags):
-- https://raw.githubusercontent.com/lidi/mcoc-index/main/details/01.md : Abomination - Dust
-- https://raw.githubusercontent.com/lidi/mcoc-index/main/details/02.md : Ebony Maw - M'Baku
-- https://raw.githubusercontent.com/lidi/mcoc-index/main/details/03.md : M.O.D.O.K. - She-Hulk
-- https://raw.githubusercontent.com/lidi/mcoc-index/main/details/04.md : She-Hulk (Deathless) - Wong
+- https://raw.githubusercontent.com/lidi/mcoc-index/main/details/01.md : Abomination - Drax
+- https://raw.githubusercontent.com/lidi/mcoc-index/main/details/02.md : Dust - Lumatrix
+- https://raw.githubusercontent.com/lidi/mcoc-index/main/details/03.md : M'Baku - Shatterstar
+- https://raw.githubusercontent.com/lidi/mcoc-index/main/details/04.md : She-Hulk - Wong
 - https://raw.githubusercontent.com/lidi/mcoc-index/main/details/05.md : Yelena Belova - Yondu
 
 Columns: name | alias | class | release date | details file | ability text link
@@ -88,6 +88,7 @@ Diablo |  | Mystic | 1/24/2019 | 01 | https://mcoc.gg/json/champions/diablo.json
 Doctor Bong |  | Skill | 4/30/2026 | 01 | https://mcoc.gg/json/champions/doctorbong.json
 Doctor Doom |  | Mystic | 11/14/2019 | 01 | https://mcoc.gg/json/champions/doctordoom.json
 Doctor Doom (Doomsday) |  | Science | 12/21/2026 | 01 | https://mcoc.gg/json/champions/doomsday.json
+Doctor Doom (Stellar Forged) |  | Cosmic |  | 01 | https://mcoc.gg/json/champions/stellardoom.json
 Doctor Octopus | Otto | Tech | 8/17/2017 | 01 | https://mcoc.gg/json/champions/doctoroctopus.json
 Doctor Strange | Dr Strange | Mystic | 3/19/2015 | 01 | https://mcoc.gg/json/champions/doctorstrange.json
 Doctor Voodoo |  | Mystic | 11/24/2016 | 01 | https://mcoc.gg/json/champions/doctorvoodoo.json
@@ -102,7 +103,7 @@ Dormammu |  | Mystic | 2/16/2017 | 01 | https://mcoc.gg/json/champions/dormammu.
 Dracula |  | Mystic | 10/16/2025 | 01 | https://mcoc.gg/json/champions/dracula.json
 Dragon Man |  | Mystic | 8/27/2020 | 01 | https://mcoc.gg/json/champions/dragonman.json
 Drax |  | Cosmic | 12/10/2014 | 01 | https://mcoc.gg/json/champions/drax.json
-Dust |  | Mutant | 2/29/2024 | 01 | https://mcoc.gg/json/champions/dust.json
+Dust |  | Mutant | 2/29/2024 | 02 | https://mcoc.gg/json/champions/dust.json
 Ebony Maw |  | Mystic | 5/31/2019 | 02 | https://mcoc.gg/json/champions/ebonymaw.json
 Electro |  | Science | 2/6/2015 | 02 | https://mcoc.gg/json/champions/electro.json
 Elektra |  | Skill | 10/8/2015 | 02 | https://mcoc.gg/json/champions/elektra.json
@@ -194,7 +195,7 @@ Loki |  | Mystic | 8/4/2016 | 02 | https://mcoc.gg/json/champions/loki.json
 Longshot |  | Mystic | 2/13/2020 | 02 | https://mcoc.gg/json/champions/longshot.json
 Luke Cage | Papa Luke | Science | 11/26/2015 | 02 | https://mcoc.gg/json/champions/lukecage.json
 Lumatrix |  | Skill | 4/9/2025 | 02 | https://mcoc.gg/json/champions/lumatrix.json
-M'Baku | mbaku | Skill | 2/12/2026 | 02 | https://mcoc.gg/json/champions/mbaku.json
+M'Baku | mbaku | Skill | 2/12/2026 | 03 | https://mcoc.gg/json/champions/mbaku.json
 M.O.D.O.K. | MODOK | Science | 12/21/2017 | 03 | https://mcoc.gg/json/champions/modok.json
 Madelyne Pryor |  | Mystic | 3/26/2026 | 03 | https://mcoc.gg/json/champions/madelynepryor.json
 Maestro |  | Cosmic | 11/15/2023 | 03 | https://mcoc.gg/json/champions/maestro.json
@@ -287,7 +288,7 @@ Sersi |  | Cosmic | 11/11/2021 | 03 | https://mcoc.gg/json/champions/sersi.json
 Shang-Chi |  | Skill | 5/13/2021 | 03 | https://mcoc.gg/json/champions/shangchi.json
 Shathra |  | Mystic | 9/26/2024 | 03 | https://mcoc.gg/json/champions/shathra.json
 Shatterstar |  | Mutant | 6/25/2026 | 03 | https://mcoc.gg/json/champions/shatterstar.json
-She-Hulk |  | Science | 3/3/2016 | 03 | https://mcoc.gg/json/champions/shehulk.json
+She-Hulk |  | Science | 3/3/2016 | 04 | https://mcoc.gg/json/champions/shehulk.json
 She-Hulk (Deathless) |  | Science | 12/20/2024 | 04 | https://mcoc.gg/json/champions/deathlessshehulk.json
 Shocker |  | Tech | 4/13/2023 | 04 | https://mcoc.gg/json/champions/shocker.json
 Shuri |  | Tech | 11/17/2022 | 04 | https://mcoc.gg/json/champions/shuri.json
