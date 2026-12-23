@@ -143,7 +143,7 @@ Henchpool (Skill) |  | Skill | 11/13/2024 | 02 | https://mcoc.gg/json/champions/
 Henchpool (Tech) |  | Tech | 11/13/2024 | 02 | https://mcoc.gg/json/champions/henchpooltech.json
 Hercules |  | Cosmic | 7/15/2021 | 02 | https://mcoc.gg/json/champions/hercules.json
 High Evolutionary |  | Science | 7/31/2025 | 02 | https://mcoc.gg/json/champions/highevolutionary.json
-Hit-Monkey |  | Skill | 6/25/2020 | 02 | https://mcoc.gg/json/champions/hitmonkey.json
+Hit-Monkey | Monkey | Skill | 6/25/2020 | 02 | https://mcoc.gg/json/champions/hitmonkey.json
 Hobgoblin |  | Tech | 7/16/2026 | 02 | https://mcoc.gg/json/champions/hobgoblin.json
 Howard The Duck |  | Tech | 12/22/2016 | 02 | https://mcoc.gg/json/champions/howardtheduck.json
 Hulk |  | Science | 12/10/2014 | 02 | https://mcoc.gg/json/champions/hulk.json
@@ -162,7 +162,7 @@ Invisible Woman (Victorious) |  | Science | 11/2/2026 | 02 | https://mcoc.gg/jso
 Iron Fist |  | Mystic | 12/10/2014 | 02 | https://mcoc.gg/json/champions/ironfist.json
 Iron Fist (Immortal) |  | Mystic | 8/20/2015 | 02 | https://mcoc.gg/json/champions/ironfistimmortal.json
 Iron Man |  | Tech | 12/10/2014 | 02 | https://mcoc.gg/json/champions/ironman.json
-Iron Man (Infamous) | iDoom | Tech | 9/29/2022 | 02 | https://mcoc.gg/json/champions/ironmaninfamous.json
+Iron Man (Infamous) | iDoom Doom | Tech | 9/29/2022 | 02 | https://mcoc.gg/json/champions/ironmaninfamous.json
 Iron Man (Infinity War) | IMIW | Tech | 5/24/2018 | 02 | https://mcoc.gg/json/champions/ironmaninfinitywar.json
 Iron Patriot |  | Tech | 7/2/2015 | 02 | https://mcoc.gg/json/champions/ironpatriot.json
 Ironheart |  | Tech | 2/15/2024 | 02 | https://mcoc.gg/json/champions/ironheart.json
@@ -271,7 +271,7 @@ Sabretooth |  | Mutant | 3/29/2018 | 03 | https://mcoc.gg/json/champions/sabreto
 Sandman |  | Science | 4/27/2023 | 03 | https://mcoc.gg/json/champions/sandman.json
 Sasquatch | Sassy | Mystic | 7/23/2020 | 03 | https://mcoc.gg/json/champions/sasquatch.json
 Sauron |  | Mutant | 1/27/2022 | 03 | https://mcoc.gg/json/champions/sauron.json
-Scarlet Witch |  | Mystic | 6/7/2021 | 03 | https://mcoc.gg/json/champions/scarletwitchsigil.json
+Scarlet Witch | Switch Sigil | Mystic | 6/7/2021 | 03 | https://mcoc.gg/json/champions/scarletwitchsigil.json
 Scarlet Witch (Classic) |  | Mystic | 12/10/2014 | 03 | https://mcoc.gg/json/champions/scarletwitch.json
 Scorpion |  | Science | 4/28/2022 | 03 | https://mcoc.gg/json/champions/scorpion.json
 Scream |  | Cosmic | 10/17/2024 | 03 | https://mcoc.gg/json/champions/scream.json
